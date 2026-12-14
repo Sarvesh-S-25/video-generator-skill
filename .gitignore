@@ -1,0 +1,9 @@
+**/__pycache__/
+*.pyc
+**/.cache/
+*.blend
+*.blend1
+*.mp4
+*.wav
+*.DS_Store
+Thumbs.db
